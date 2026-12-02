@@ -2,11 +2,11 @@ using System.Collections.ObjectModel;
 using System.Windows;
 using System.Windows.Controls;
 using Clipper.Core.Ports.Inbound;
-using Wpf.Ui.Controls;
+using VellumUI.Controls;
 
 namespace Clipper.Windows;
 
-public partial class PatternEditorWindow : FluentWindow
+public partial class PatternEditorWindow : VellumWindow
 {
     private readonly IPatternService _patternService;
     private ObservableCollection<ClipboardPattern> _patterns;

@@ -2,11 +2,11 @@ using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
 using Clipper.Core.Ports.Inbound;
-using Wpf.Ui.Controls;
+using VellumUI.Controls;
 
 namespace Clipper.Windows;
 
-public partial class SettingsWindow : FluentWindow
+public partial class SettingsWindow : VellumWindow
 {
     private readonly ISettingsService _settingsService;
     private HotkeyConfig _currentHotkey;

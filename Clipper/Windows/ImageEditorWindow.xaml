@@ -1,17 +1,17 @@
-﻿<controls:VellumWindow x:Class="Clipper.Windows.ImageEditorWindow"
+﻿<controls:FacetWindow x:Class="Clipper.Windows.ImageEditorWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:controls="clr-namespace:VellumUI.Controls;assembly=VellumUI"
+        xmlns:controls="clr-namespace:Facet.Ui.Wpf.Controls;assembly=Facet.Ui.Wpf"
         mc:Ignorable="d"
         Title="Markup Image" Height="600" Width="820"
-        WindowIcon="{StaticResource Vellum.Icon.Geometry.Layers}"
+        WindowIcon="{StaticResource Facet.Wpf.Ui.Icon.Geometry.Layers}"
         WindowStartupLocation="CenterOwner">
     <Window.Resources>
         <Style x:Key="ToolRadioButtonStyle" TargetType="RadioButton">
             <Setter Property="Background" Value="Transparent"/>
-            <Setter Property="Foreground" Value="{DynamicResource Vellum.Brush.Foreground.Secondary}"/>
+            <Setter Property="Foreground" Value="{DynamicResource Facet.Wpf.Ui.Brush.Foreground.Secondary}"/>
             <Setter Property="Padding" Value="8,4"/>
             <Setter Property="Margin" Value="0,0,3,0"/>
             <Setter Property="Cursor" Value="Hand"/>
@@ -29,11 +29,11 @@
                         </Border>
                         <ControlTemplate.Triggers>
                             <Trigger Property="IsMouseOver" Value="True">
-                                <Setter TargetName="border" Property="Background" Value="{DynamicResource Vellum.Brush.Background.InputHover}"/>
-                                <Setter Property="Foreground" Value="{DynamicResource Vellum.Brush.Foreground.Primary}"/>
+                                <Setter TargetName="border" Property="Background" Value="{DynamicResource Facet.Wpf.Ui.Brush.Background.InputHover}"/>
+                                <Setter Property="Foreground" Value="{DynamicResource Facet.Wpf.Ui.Brush.Foreground.Primary}"/>
                             </Trigger>
                             <Trigger Property="IsChecked" Value="True">
-                                <Setter TargetName="border" Property="Background" Value="{DynamicResource Vellum.Brush.Primary}"/>
+                                <Setter TargetName="border" Property="Background" Value="{DynamicResource Facet.Wpf.Ui.Brush.Primary}"/>
                                 <Setter Property="Foreground" Value="#090D16"/>
                             </Trigger>
                         </ControlTemplate.Triggers>
@@ -50,7 +50,7 @@
             <RowDefinition Height="Auto"/>
         </Grid.RowDefinitions>
 
-        <Border Grid.Row="0" Background="{DynamicResource Vellum.Brush.Background.Surface}" BorderBrush="{DynamicResource Vellum.Brush.Border.Default}" BorderThickness="0,0,0,1" Padding="8,4">
+        <Border Grid.Row="0" Background="{DynamicResource Facet.Wpf.Ui.Brush.Background.Surface}" BorderBrush="{DynamicResource Facet.Wpf.Ui.Brush.Border.Default}" BorderThickness="0,0,0,1" Padding="8,4">
             <DockPanel>
                 <StackPanel Orientation="Horizontal" DockPanel.Dock="Left" VerticalAlignment="Center">
                     <RadioButton x:Name="btnPen" Content="Pen" IsChecked="True" Style="{StaticResource ToolRadioButtonStyle}" Checked="Tool_Checked"/>
@@ -60,7 +60,7 @@
                     <RadioButton x:Name="btnRectSolid" Content="Solid Rect" Style="{StaticResource ToolRadioButtonStyle}" Checked="Tool_Checked"/>
                     <RadioButton x:Name="btnBlur" Content="Blur" Style="{StaticResource ToolRadioButtonStyle}" Checked="Tool_Checked"/>
                     
-                    <Separator Margin="8,2" Width="1" Background="{DynamicResource Vellum.Brush.Border.Default}"/>
+                    <Separator Margin="8,2" Width="1" Background="{DynamicResource Facet.Wpf.Ui.Brush.Border.Default}"/>
                     
                     <ComboBox x:Name="comboColor" Width="95" MinHeight="26" VerticalContentAlignment="Center" SelectionChanged="Color_SelectionChanged" Padding="6,2" FontSize="12">
                         <ComboBoxItem Content="Red" Tag="Red" IsSelected="True"/>
@@ -72,7 +72,7 @@
                     </ComboBox>
                 </StackPanel>
 
-                <Button Content="Clear All" Click="Clear_Click" Style="{StaticResource Vellum.Style.Button.Danger}" HorizontalAlignment="Right" Padding="10,3" MinHeight="26" FontSize="11"/>
+                <Button Content="Clear All" Click="Clear_Click" Style="{StaticResource Facet.Wpf.Ui.Style.Button.Danger}" HorizontalAlignment="Right" Padding="10,3" MinHeight="26" FontSize="11"/>
             </DockPanel>
         </Border>
 
@@ -86,14 +86,14 @@
             </Grid>
         </ScrollViewer>
 
-        <Border Grid.Row="2" Background="{DynamicResource Vellum.Brush.Background.Surface}" BorderBrush="{DynamicResource Vellum.Brush.Border.Default}" BorderThickness="0,1,0,0" Padding="10,6">
+        <Border Grid.Row="2" Background="{DynamicResource Facet.Wpf.Ui.Brush.Background.Surface}" BorderBrush="{DynamicResource Facet.Wpf.Ui.Brush.Border.Default}" BorderThickness="0,1,0,0" Padding="10,6">
             <DockPanel>
-                <TextBlock Text="Edit and Markup" VerticalAlignment="Center" Foreground="{DynamicResource Vellum.Brush.Foreground.Muted}" FontSize="12"/>
+                <TextBlock Text="Edit and Markup" VerticalAlignment="Center" Foreground="{DynamicResource Facet.Wpf.Ui.Brush.Foreground.Muted}" FontSize="12"/>
                 <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
-                    <Button Content="Cancel" Click="Cancel_Click" Style="{StaticResource Vellum.Style.Button.Secondary}" Margin="0,0,8,0" Width="80" Padding="10,4" MinHeight="28" FontSize="12"/>
-                    <Button Click="Save_Click" Style="{StaticResource Vellum.Style.Button.Primary}" Padding="12,4" MinHeight="28" FontSize="12" FontWeight="SemiBold">
+                    <Button Content="Cancel" Click="Cancel_Click" Style="{StaticResource Facet.Wpf.Ui.Style.Button.Secondary}" Margin="0,0,8,0" Width="80" Padding="10,4" MinHeight="28" FontSize="12"/>
+                    <Button Click="Save_Click" Style="{StaticResource Facet.Wpf.Ui.Style.Button.Primary}" Padding="12,4" MinHeight="28" FontSize="12" FontWeight="SemiBold">
                         <StackPanel Orientation="Horizontal">
-                            <controls:VellumIcon Data="{StaticResource Vellum.Icon.Geometry.Copy}" Size="12" Margin="0,0,4,0"/>
+                            <controls:FacetIcon Data="{StaticResource Facet.Wpf.Ui.Icon.Geometry.Copy}" Size="12" Margin="0,0,4,0"/>
                             <TextBlock Text="Copy to Clipboard" VerticalAlignment="Center"/>
                         </StackPanel>
                     </Button>
@@ -101,4 +101,4 @@
             </DockPanel>
         </Border>
     </Grid>
-</controls:VellumWindow>
+</controls:FacetWindow>

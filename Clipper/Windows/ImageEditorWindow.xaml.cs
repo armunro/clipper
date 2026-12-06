@@ -5,11 +5,11 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
-using VellumUI.Controls;
+using Facet.Ui.Wpf.Controls;
 
 namespace Clipper.Windows;
 
-public partial class ImageEditorWindow : VellumWindow
+public partial class ImageEditorWindow : FacetWindow
 {
     private System.Windows.Point _startPoint;
     private System.Windows.Shapes.Rectangle? _rectPreview;

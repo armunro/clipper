@@ -2,11 +2,11 @@ using System.Collections.ObjectModel;
 using System.Windows;
 using System.Windows.Controls;
 using Clipper.Core.Ports.Inbound;
-using VellumUI.Controls;
+using Facet.Ui.Wpf.Controls;
 
 namespace Clipper.Windows;
 
-public partial class PatternEditorWindow : VellumWindow
+public partial class PatternEditorWindow : FacetWindow
 {
     private readonly IPatternService _patternService;
     private ObservableCollection<ClipboardPattern> _patterns;

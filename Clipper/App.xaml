@@ -4,7 +4,7 @@
     <Application.Resources>
         <ResourceDictionary>
             <ResourceDictionary.MergedDictionaries>
-                <ResourceDictionary Source="pack://application:,,,/VellumUI;component/Themes/VellumTheme.xaml" />
+                <ResourceDictionary Source="pack://application:,,,/Facet.Ui.Wpf;component/Themes/FacetTheme.xaml" />
                 <ResourceDictionary Source="Themes/SharedTheme.xaml"/>
             </ResourceDictionary.MergedDictionaries>
         </ResourceDictionary>

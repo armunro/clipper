@@ -6,11 +6,11 @@ using System.Windows.Forms;
 using System.Windows.Interop;
 using Clipper.Core.Ports.Inbound;
 using Clipper.Core.Ports.Outbound;
-using VellumUI.Controls;
+using Facet.Ui.Wpf.Controls;
 
 namespace Clipper.Windows;
 
-public partial class MainWindow : VellumWindow
+public partial class MainWindow : FacetWindow
 {
     private const int HOTKEY_LAUNCH_ID = 9000;
     private const int HOTKEY_CAPTURE_ID = 9001;
